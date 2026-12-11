@@ -239,6 +239,30 @@
   }
 
   /**
+   * Show one product menu category at a time
+   */
+  const menuCategoryButtons = document.querySelectorAll('.menu-category-button');
+  menuCategoryButtons.forEach(button => {
+    button.addEventListener('click', () => {
+      const selectedPanel = document.getElementById(button.dataset.menuCategory);
+      if (!selectedPanel) return;
+
+      const shouldOpen = selectedPanel.hidden;
+      document.querySelectorAll('.menu-category-panel').forEach(panel => {
+        panel.hidden = true;
+      });
+      menuCategoryButtons.forEach(categoryButton => {
+        categoryButton.setAttribute('aria-expanded', 'false');
+      });
+
+      if (shouldOpen) {
+        selectedPanel.hidden = false;
+        button.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+
+  /**
    * Init isotope layout and filters
    */
   document.querySelectorAll('.isotope-layout').forEach(function(isotopeItem) {

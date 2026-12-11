@@ -2511,6 +2511,71 @@ body.index-page {
 .menu-product-group + .menu-product-group {
   margin-top: 52px;
 }
+.menu-category-choices {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-bottom: 30px;
+}
+.menu-category-button {
+  align-items: center;
+  background: #fffdf9;
+  border: 1px solid #ecdfd3;
+  border-radius: 16px;
+  box-shadow: 0 8px 22px rgba(57, 37, 31, 0.05);
+  color: inherit;
+  cursor: pointer;
+  display: flex;
+  gap: 16px;
+  min-height: 112px;
+  padding: 20px 22px;
+  text-align: left;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+  width: 100%;
+}
+.menu-category-button:hover,
+.menu-category-button[aria-expanded="true"] {
+  border-color: #bf4c2b;
+  box-shadow: 0 14px 30px rgba(57, 37, 31, 0.1);
+  transform: translateY(-3px);
+}
+.menu-category-button:focus-visible {
+  outline: 3px solid #bf4c2b;
+  outline-offset: 3px;
+}
+.menu-category-icon {
+  align-items: center;
+  background: #f8e9dc;
+  border-radius: 14px;
+  color: #a74729;
+  display: inline-flex;
+  flex: 0 0 54px;
+  font-size: 24px;
+  height: 54px;
+  justify-content: center;
+}
+.menu-category-copy {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 5px;
+}
+.menu-category-copy strong {
+  color: #39251f;
+  font-size: 17px;
+  font-weight: 800;
+}
+.menu-category-copy small {
+  color: #897a70;
+  font-size: 12px;
+}
+.menu-category-arrow {
+  color: #bf4c2b;
+  font-size: 18px;
+}
+.menu-category-panel[hidden] {
+  display: none !important;
+}
 .menu-product-heading {
   align-items: end;
   display: flex;
@@ -3186,6 +3251,31 @@ body.index-page {
 
 .menu-section {
   background: #faf4ed;
+}
+
+@media (max-width: 575px) {
+  .menu-category-choices {
+    gap: 10px;
+  }
+  .menu-category-button {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+    min-height: 150px;
+    padding: 15px;
+    position: relative;
+  }
+  .menu-category-arrow {
+    position: absolute;
+    right: 14px;
+    top: 16px;
+  }
+  .menu-category-copy strong {
+    font-size: 14px;
+  }
+  .menu-category-copy small {
+    font-size: 11px;
+  }
 }
 
 .menu-heading {

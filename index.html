@@ -213,7 +213,19 @@
         <div class="menu-heading" data-aos="fade-up">
           <div><span class="rajwa-kicker">Pilihan menu</span><h2>Menu &amp; harga Rajwa</h2></div>
         </div>
-        <div class="menu-product-group" data-aos="fade-up">
+        <div class="menu-category-choices" role="group" aria-label="Pilih kategori menu">
+          <button type="button" class="menu-category-button" data-menu-category="menu-satuan-panel" aria-controls="menu-satuan-panel" aria-expanded="false">
+            <span class="menu-category-icon" aria-hidden="true"><i class="bi bi-egg-fried"></i></span>
+            <span class="menu-category-copy"><strong>Pempek Satuan</strong><small>Pilih pempek per pcs</small></span>
+            <i class="bi bi-arrow-up-right menu-category-arrow" aria-hidden="true"></i>
+          </button>
+          <button type="button" class="menu-category-button" data-menu-category="menu-paket-panel" aria-controls="menu-paket-panel" aria-expanded="false">
+            <span class="menu-category-icon" aria-hidden="true"><i class="bi bi-box-seam"></i></span>
+            <span class="menu-category-copy"><strong>Paket Pempek</strong><small>Pilihan praktis untuk berbagi</small></span>
+            <i class="bi bi-arrow-up-right menu-category-arrow" aria-hidden="true"></i>
+          </button>
+        </div>
+        <div class="menu-product-group menu-category-panel" id="menu-satuan-panel" data-aos="fade-up" hidden>
           <div class="menu-product-heading"><div><span class="rajwa-kicker">Pilih satuan</span><h3>Pempek satuan</h3></div><p>Dijual per pcs, disajikan dengan cuko.</p></div>
           <div class="row row-cols-2 row-cols-md-3 row-cols-xl-4 g-3 g-lg-4">
             <div class="col"><button type="button" class="menu-product-card" data-bs-toggle="modal" data-bs-target="#galleryDetailModal" data-title="Pempek Lenjer" data-description="Pempek berbentuk memanjang tanpa isian, terbuat dari adonan ikan dan sagu. Rasa ikannya paling terasa dengan tekstur kenyal. Dijual per pcs, disajikan dengan cuko." data-price="Rp10.000 / pcs" data-image="assets/img/FOTO%20PRODUK%20PEMPEK/PCS/pempek%20lenjer_pcs.png" aria-label="Lihat detail Pempek Lenjer"><img src="assets/img/FOTO%20PRODUK%20PEMPEK/PCS/pempek%20lenjer_pcs.png" alt="Pempek Lenjer satuan" loading="lazy"><span class="menu-product-info"><strong>Pempek Lenjer</strong><span>Rp10.000</span><small>Lihat detail <i class="bi bi-arrow-up-right" aria-hidden="true"></i></small></span></button></div>
@@ -224,7 +236,7 @@
             <div class="col"><button type="button" class="menu-product-card" data-bs-toggle="modal" data-bs-target="#galleryDetailModal" data-title="Pempek Kapal Selam" data-description="Pempek berukuran besar berisi telur ayam utuh di dalam adonan ikan dan sagu. Tekstur kenyal, rasa gurih, dan paling mengenyangkan. Dijual per pcs, disajikan dengan cuko." data-price="Rp21.000 / pcs" data-image="assets/img/FOTO%20PRODUK%20PEMPEK/PCS/pempek%20kapal%20selam_pcs.png" aria-label="Lihat detail Pempek Kapal Selam"><img src="assets/img/FOTO%20PRODUK%20PEMPEK/PCS/pempek%20kapal%20selam_pcs.png" alt="Pempek Kapal Selam satuan" loading="lazy"><span class="menu-product-info"><strong>Pempek Kapal Selam</strong><span>Rp21.000</span><small>Lihat detail <i class="bi bi-arrow-up-right" aria-hidden="true"></i></small></span></button></div>
           </div>
         </div>
-        <div class="menu-product-group" data-aos="fade-up">
+        <div class="menu-product-group menu-category-panel" id="menu-paket-panel" data-aos="fade-up" hidden>
           <div class="menu-product-heading"><div><span class="rajwa-kicker">Isi 4 pcs per paket*</span><h3>Paket pempek</h3></div><p>Pilihan praktis untuk dinikmati bersama.</p></div>
           <div class="row row-cols-2 row-cols-md-3 row-cols-xl-4 g-3 g-lg-4">
             <div class="col"><button type="button" class="menu-product-card" data-bs-toggle="modal" data-bs-target="#galleryDetailModal" data-title="Paket Lenjer" data-description="Isi 4 pcs Pempek Lenjer, lengkap dengan cuko. Pilihan hemat untuk pencinta rasa ikan yang kuat." data-price="Rp39.000 / paket" data-image="assets/img/FOTO%20PRODUK%20PEMPEK/PAKET/paket%20lenjer.png" aria-label="Lihat detail Paket Lenjer"><img src="assets/img/FOTO%20PRODUK%20PEMPEK/PAKET/paket%20lenjer.png" alt="Paket berisi empat Pempek Lenjer" loading="lazy"><span class="menu-product-info"><strong>Paket Lenjer</strong><span>Rp39.000</span><small>Lihat detail <i class="bi bi-arrow-up-right" aria-hidden="true"></i></small></span></button></div>
